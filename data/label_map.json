@@ -1,0 +1,17 @@
+{
+  "joy": "happy",
+  "amusement": "happy",
+  "surprise": "happy",
+  "sadness": "sad",
+  "grief": "sad",
+  "anger": "angry",
+  "annoyance": "angry",
+  "fear": "anxious",
+  "nervousness": "anxious",
+  "neutral": "neutral",
+  "other": "other",
+  "love": "happy",
+  "disgust": "other",
+  "embarrassment": "other",
+  "remorse": "sad"
+}

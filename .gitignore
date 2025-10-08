@@ -1,0 +1,53 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.DS_Store
+*.sqlite3
+.env
+.venv/
+venv/
+.env/
+.idea/
+.vscode/
+*.egg-info/
+*.egg
+
+# === Checkpoints & Outputs ===
+logs/
+runs/
+outputs/
+checkpoints/
+wandb/
+lightning_logs/
+
+# === Data ===
+data/raw/
+data/processed/*.csv.bak
+data/processed/*.tmp
+data/processed/*.zip
+*.parquet
+
+# Keep processed clean CSVs (optional)
+!data/processed/goemotions_train_clean.csv
+!data/processed/goemotions_validation_clean.csv
+!data/processed/goemotions_test_clean.csv
+
+# === Models ===
+models/
+!models/roberta-emotion/final_augmented/config.json
+!models/roberta-emotion/final_augmented/pytorch_model.bin
+!models/roberta-emotion/final_augmented/tokenizer_config.json
+!models/roberta-emotion/final_augmented/vocab.json
+!models/roberta-emotion/final_augmented/merges.txt
+
+# === Notebooks ===
+*.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# === OS Files ===
+Thumbs.db
+.DS_Store
+
