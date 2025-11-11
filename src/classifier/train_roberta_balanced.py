@@ -208,7 +208,7 @@ print(classification_report(labels, preds, target_names=[id2name[i] for i in ran
 # =========================
 # SAVE
 # =========================
-final_dir = os.path.join(OUT_DIR, "final_balanced_dataset")
+final_dir = os.path.join(OUT_DIR, "final_augmented")
 trainer.save_model(final_dir)
 tokenizer.save_pretrained(final_dir)
 print("\n✅ Training complete. Model + tokenizer saved to:", final_dir)
